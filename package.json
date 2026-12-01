@@ -1,0 +1,12 @@
+{
+  "name": "skybrawl-arena-fighter",
+  "version": "2.0.0",
+  "description": "Skybrawl — Web-based PC Arena Fighter inspired by Brawlhalla with Host/Join Rooms, Custom Weapons, Graphics, and Haptics.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
